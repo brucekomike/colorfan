@@ -1,0 +1,7 @@
+# common baseline (vibe-station git-parameters)
+**/build
+**/archives
+**/.venv
+**/__pycache__
+**/.DS_Store
+**/._*
